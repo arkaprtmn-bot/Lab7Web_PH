@@ -1,4 +1,4 @@
-# Praktikum 7: Pemrograman Server-Side dengan PHP (`Lab7Web_PHP`)
+
 
 **Nama:** Muhammad Arka Pratama Nuryanto  
 **NIM:** 312510212  
